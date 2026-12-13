@@ -19,7 +19,7 @@
   <div class="d-flex flex-column gap-4 m-3">
     <section class="d-flex flex-column align-items-center justify-content-center bg-dark text-light mh-200px">
       <h1 class="text-center">wbibabo</h1>
-      <p class="text-center">一个热爱前段的初中生</p>
+      <p class="text-center">一个热爱前端的初中生</p>
     </section>
     <section class="d-flex flex-column flex-md-row">
       <div class="card flex-grow-1">
